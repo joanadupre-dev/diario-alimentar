@@ -116,8 +116,10 @@ body:not([data-tab=registrar]) [data-pane=registrar],body:not([data-tab=medicaco
 .panel{background:var(--soft);border-radius:18px;padding:20px}
 .panel h2{margin-bottom:14px}
 label.l{display:block;font-size:14px;font-weight:600;margin:14px 0 6px}
-.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.row{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:10px}
 input[type=date],input[type=time],input[type=text],textarea{width:100%;font-size:16px;min-height:44px;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--card)}
+input[type=date],input[type=time]{-webkit-appearance:none;appearance:none;display:block;max-width:100%;text-align:left;line-height:1.4}
+input[type=date]::-webkit-date-and-time-value,input[type=time]::-webkit-date-and-time-value{text-align:left;margin:0}
 textarea{min-height:64px;resize:vertical}
 .seg{display:flex;flex-wrap:wrap;gap:8px}
 .seg button,.chip{min-height:44px;padding:8px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);font-size:15px;font-weight:500}
