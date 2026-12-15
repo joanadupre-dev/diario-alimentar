@@ -110,7 +110,7 @@ body:not([data-tab=registrar]) [data-pane=registrar],body:not([data-tab=medicaco
 </section>
 
 <style>
-.main{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;padding:26px 0 10px}
+.main{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;padding:26px 18px 10px}
 .main,.hist{max-width:760px}
 .meds{background:transparent;border:0}
 .panel{background:var(--soft);border-radius:18px;padding:20px}
@@ -199,6 +199,7 @@ textarea{min-height:64px;resize:vertical}
 .track{display:flex;height:22px;border-radius:6px;overflow:hidden;background:var(--soft)}
 .track i{display:block;height:100%}
 .bar .meta{grid-column:2;font-size:13px;color:var(--mute)}
+@media(max-width:560px){.bar{grid-template-columns:minmax(0,1fr);gap:6px}.bar .meta{grid-column:1}.hist .top .btn{min-height:42px;padding:8px 14px;font-size:15px}}
 .legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--mute);margin-top:12px}
 .legend span::before{content:"";display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;background:var(--c);vertical-align:-1px}
 .empty{padding:26px 18px;border:2px dashed var(--line);border-radius:14px;color:var(--mute);text-align:center}
@@ -219,7 +220,7 @@ textarea{min-height:64px;resize:vertical}
 </div>
 
 <style>
-.hist{padding:18px 0 60px}
+.hist{padding:18px 18px 60px}
 .hist .top{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:end;margin-bottom:8px}
 .day{margin-top:22px}
 .day h3{font-size:15px;font-weight:700;margin:0 0 8px;color:var(--mute)}
